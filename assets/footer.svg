@@ -1,0 +1,26 @@
+
+      <svg
+        width="854"
+        height="90"
+        viewBox="0 0 854 90"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <style>
+      .text {   font-size: 30px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } path {   transform: rotate(180deg);   transform-origin: 50% 50%;  } 
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
+    </style>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 854 90"
+        >
+          <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0A0F1E"/>
+              </linearGradient>
+            </defs>
+          <path fill="url(#linear)"  fill-opacity="1" d="M 61 0 L 793 0 Q 854 0 854 61 L 854 29 Q 854 90 793 90 L 61 90 Q 0 90 0 29 L 0 61 Q 0 0 61 0 z"></path>
+        </svg>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="52%" class="text" style="fill:#FFFFFF;" stroke="#none" stroke-width="1" >thanks for stopping by</text>
+        
+      </svg>
+    

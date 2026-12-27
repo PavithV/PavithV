@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="https://github.com/PavithV"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0F1E,100:2563EB&height=220&section=header&text=Pavith%20Vickneswararajah&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Data%20Science%20Student%20%C2%B7%20Web%20and%20Mobile%20Apps&descSize=24&descAlignY=64" width="100%" alt="Pavith Vickneswararajah, Data Science Student, Web and Mobile Apps" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=7DD3FC&background=0A0F1E&center=true&vCenter=true&width=854&height=64&lines=%3E+data+science+student.;%3E+writing+my+thesis+at+Bosch+Rexroth.;%3E+AWS+certified+solutions+architect.;%3E+building+web+and+mobile+apps." width="100%" alt="Data science student. Writing my thesis at Bosch Rexroth. AWS certified solutions architect. Building web and mobile apps." />
+  <a href="https://github.com/PavithV"><img src="assets/header.svg" width="100%" alt="Pavith Vickneswararajah, Data Science Student, Web and Mobile Apps" /></a>
+  <img src="assets/typing.svg" width="100%" alt="Data science student. Writing my thesis at Bosch Rexroth. AWS certified solutions architect. Building web and mobile apps." />
 </p>
 
 <p align="center">
-  <a href="https://pavith.runs-on.dev/"><img src="https://img.shields.io/badge/CVset-live-2563EB?style=for-the-badge&labelColor=0A0F1E" alt="CVset, live app" /></a>
-  <a href="https://workoutexporteval.vercel.app"><img src="https://img.shields.io/badge/Workout_Analysis-live-2563EB?style=for-the-badge&labelColor=0A0F1E" alt="Workout Analysis, live app" /></a>
+  <a href="https://pavith.runs-on.dev/"><img src="assets/badge-cvset.svg" alt="CVset, live app" /></a>
+  <a href="https://workoutexporteval.vercel.app"><img src="assets/badge-workout.svg" alt="Workout Analysis, live app" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/0.92-balanced_accuracy_on_5_crops-BFDBFE?style=for-the-badge&labelColor=0A0F1E" alt="0.92 balanced accuracy on 5 crops" />
-  <img src="https://img.shields.io/badge/2-AWS_certifications-BFDBFE?style=for-the-badge&labelColor=0A0F1E" alt="2 AWS certifications" />
-  <img src="https://img.shields.io/badge/1-conference_paper-BFDBFE?style=for-the-badge&labelColor=0A0F1E" alt="1 conference paper" />
+  <img src="assets/badge-accuracy.svg" alt="0.92 balanced accuracy on 5 crops" />
+  <img src="assets/badge-aws.svg" alt="2 AWS certifications" />
+  <img src="assets/badge-paper.svg" alt="1 conference paper" />
 </p>
 
 ## 🧬 about
@@ -82,7 +82,7 @@ me = {
       <sub><b>web app · live</b></sub>
       <p>Fill in a form, pick one of 12 templates and get a LaTeX CV as a PDF. Based on <a href="https://github.com/saadq/resumake.io">resumake.io</a> by Saad Quadri. An <a href="https://github.com/PavithV/resumeApp">offline Android version</a> is in the works.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>LaTeX</code></p>
-      <a href="https://pavith.runs-on.dev/"><img src="https://img.shields.io/badge/try_it-2563EB?style=for-the-badge" alt="Try CVset" /></a>
+      <a href="https://pavith.runs-on.dev/"><img src="assets/badge-try.svg" alt="Try CVset" /></a>
     </td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ me = {
       <sub><b>web app · live</b></sub>
       <p>Turns a Hevy export into sets per muscle, strength curves and personal records. Runs entirely in the browser, so no data leaves the device.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Vitest</code></p>
-      <a href="https://workoutexporteval.vercel.app"><img src="https://img.shields.io/badge/try_it-2563EB?style=for-the-badge" alt="Try Workout Analysis" /></a>
+      <a href="https://workoutexporteval.vercel.app"><img src="assets/badge-try.svg" alt="Try Workout Analysis" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🏋️ <a href="https://github.com/PavithV/OpenTracker">OpenTracker</a></h3>
@@ -119,7 +119,7 @@ me = {
 ## 🧰 stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,ts,java,cs,react,nextjs,nodejs,tailwind,postgres,mongodb,supabase,docker,aws,azure,githubactions&perline=8&theme=dark" alt="Python, scikit-learn, TypeScript, Java, C#, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, MongoDB, Supabase, Docker, AWS, Azure, GitHub Actions" />
+  <img src="assets/stack.svg" alt="Python, scikit-learn, TypeScript, Java, C#, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, MongoDB, Supabase, Docker, AWS, Azure, GitHub Actions" />
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:2563EB,100:0A0F1E&height=90&section=footer&text=thanks%20for%20stopping%20by&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Thanks for stopping by" /></p>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" /></p>
