@@ -80,7 +80,7 @@ me = {
     <td width="50%" valign="top">
       <h3>📄 <a href="https://github.com/PavithV/cvset">CVset</a></h3>
       <sub><b>web app · live</b></sub>
-      <p>Fill in a form, pick one of 12 templates and get a LaTeX CV as a PDF. Based on <a href="https://github.com/saadq/resumake.io">resumake.io</a> by Saad Quadri. An <a href="https://github.com/PavithV/resumeApp">offline Android version</a> is in the works.</p>
+      <p>Fill in a form, pick one of 12 templates and get a LaTeX CV as a PDF. Based on <a href="https://github.com/saadq/resumake.io">resumake.io</a> by Saad Quadri.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>LaTeX</code></p>
       <a href="https://pavith.runs-on.dev/"><img src="assets/badge-try.svg" alt="Try CVset" /></a>
     </td>
@@ -108,10 +108,10 @@ me = {
       <p><code>Python</code> <code>Plotly Dash</code> <code>TimescaleDB</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔗 <a href="https://github.com/PavithV/qranalyst">QR Analytics</a></h3>
-      <sub><b>full-stack MVP</b></sub>
-      <p>Trackable QR codes with short links, scan analytics, user accounts and subscription billing.</p>
-      <p><code>Next.js</code> <code>Prisma</code> <code>Supabase</code> <code>Stripe</code></p>
+      <h3>📱 <a href="https://github.com/PavithV/resumeApp">CVset for Android</a></h3>
+      <sub><b>mobile app · in testing</b></sub>
+      <p>The CV builder as an offline app: 12 templates, compiled to PDF by a real LaTeX engine on the phone. No account and no internet permission.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Kotlin</code> <code>Rust</code> <code>LaTeX</code></p>
     </td>
   </tr>
 </table>
